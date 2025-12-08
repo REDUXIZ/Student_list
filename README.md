@@ -1,5 +1,4 @@
-Ali Bakhtiyari 
-my first project with python and tkinter for MFT
+Hi , I'm Ali Bakhtiyari – My first Python and Tkinter project for MFT.
 
 A lightweight Student Management System built with Python and Tkinter,
 featuring a clean GUI and basic CRUD operations.
